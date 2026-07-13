@@ -10,7 +10,7 @@ Frontend Developer and Cloud & DevOps Enthusiast with experience in building res
 * 🌐 Portfolio: https://portfolio-client-g2jn.onrender.com
 * 💻 GitHub Portfolio Project: https://github.com/TandelVishwa/portfolio
 * ✉️ You can contact me at [tandelvishwa398@gmail.com](mailto:tandelvishwa398@gmail.com)
-* 🧠 Currently learning Docker, Kubernetes, Jenkins, CI/CD and AWS Cloud
+* 🧠 Currently learning Docker, Kubernetes, Jenkins, AWS, and CI/CD while building full-stack projects.
 
 <p align="left">
 
